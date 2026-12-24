@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/SofiiaBondarenko/react_hw3",
+  "homepage": "https://sofiiabondarenko.github.io/react_hw3/",
   "scripts": {
     "dev": "vite",
     "predeploy": "npm run build",
