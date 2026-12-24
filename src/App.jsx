@@ -15,9 +15,7 @@ function App() {
       tag={user.tag}
       location={user.location}
       avatar={user.avatar}
-          stats={user.stats}
-      ></Profile>
-
+          stats={user.stats}></Profile>
       <Statistics title="Upload stats" stats={data} />;
       <Statistics stats={data} />;
       <FriendList friends={friends} />
